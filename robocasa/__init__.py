@@ -1000,17 +1000,7 @@ from robosuite.environments import ALL_ENVIRONMENTS
 from robosuite.models.grippers import ALL_GRIPPERS
 from robosuite.robots import ALL_ROBOTS
 
-import mujoco
-
-assert (
-    mujoco.__version__ == "3.3.1"
-), "MuJoCo version must be 3.3.1. Please run pip install mujoco==3.3.1"
-
-import numpy
-
-assert numpy.__version__ in [
-    "2.2.5",
-], "numpy version must be 2.2.5. Please install this version."
+# py314 fork: the exact mujoco 3.3.1 and numpy 2.2.5 checks are dropped, the versions follow SparsePolicy's environment.
 
 import robosuite
 
